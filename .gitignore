@@ -1,0 +1,3 @@
+# Release binaries are stored as GitHub Release assets.
+*
+!.gitignore
